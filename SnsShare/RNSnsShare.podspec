@@ -10,9 +10,10 @@ Pod::Spec.new do |s|
   s.license      = "MIT"
   # s.license      = { :type => "MIT", :file => "FILE_LICENSE" }
   s.author             = { "author" => "author@domain.cn" }
-  s.platform     = :ios, "7.0"
+  s.platform     = :ios, "15.1"
   s.source       = { :git => "https://github.com/xiaoxinbo118/RNSnsShare.git", :tag => "v#{s.version}" }
-  s.source_files  = "**/*.{h,m}"
+  s.source_files  = "**/*.{h,m,swift}"
+  s.swift_version = "5.0"
   s.requires_arc = true
 
 

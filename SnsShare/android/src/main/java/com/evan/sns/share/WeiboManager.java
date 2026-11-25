@@ -52,6 +52,7 @@ public class WeiboManager {
 
     public void authorize(Activity activity, AsyncWorkHandler handler) {
         mSsoHandler = new SsoHandler(activity);
+        mSsoResultHandler = handler;
 
         mSsoHandler.authorize(new WbSsoResult());
     }
@@ -101,23 +102,23 @@ public class WeiboManager {
             result.append(token.getExpiresTime());
             result.append("refresh_token=");
             result.append(token.getRefreshToken());
-            mShareResultHandler.onSuccess(result.toString());
-            mShareResultHandler = null;
-            mShareHandler = null;
+            mSsoResultHandler.onSuccess(result.toString());
+            mSsoResultHandler = null;
+            mSsoHandler = null;
         }
 
         @Override
         public void cancel() {
-            mShareResultHandler.onError(-1, "has canceled");
-            mShareResultHandler = null;
-            mShareHandler = null;
+            mSsoResultHandler.onError(-1, "has canceled");
+            mSsoResultHandler = null;
+            mSsoHandler = null;
         }
 
         @Override
         public void onFailure(WbConnectErrorMessage errorMessage) {
-            mShareResultHandler.onError( Integer.parseInt(errorMessage.getErrorCode()), "has failed");
-            mShareResultHandler = null;
-            mShareHandler = null;
+            mSsoResultHandler.onError(Integer.parseInt(errorMessage.getErrorCode()), "has failed");
+            mSsoResultHandler = null;
+            mSsoHandler = null;
         }
     }
 }

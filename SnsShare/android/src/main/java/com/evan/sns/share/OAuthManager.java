@@ -127,6 +127,7 @@ public class OAuthManager {
 
                     //最后异常抛出即可
                     handler.onError(Integer.parseInt(resultStatus), errmsg);
+                    return;
                 }
 
                 handler.onSuccess(authCode);

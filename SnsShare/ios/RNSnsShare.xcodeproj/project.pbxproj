@@ -7,14 +7,22 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		6364AC53232F9E6400990E0C /* EVNShareModel.m in Sources */ = {isa = PBXBuildFile; fileRef = 6364AC4C232F9E6300990E0C /* EVNShareModel.m */; };
-		6364AC54232F9E6400990E0C /* EVNShareManager.m in Sources */ = {isa = PBXBuildFile; fileRef = 6364AC4D232F9E6300990E0C /* EVNShareManager.m */; };
-		6364AC55232F9E6400990E0C /* EVNWXManager.m in Sources */ = {isa = PBXBuildFile; fileRef = 6364AC4E232F9E6300990E0C /* EVNWXManager.m */; };
-		6364AC56232F9E6400990E0C /* RNSnsSocial.m in Sources */ = {isa = PBXBuildFile; fileRef = 6364AC4F232F9E6300990E0C /* RNSnsSocial.m */; };
-		63FAA478233E052800BCCA88 /* RNSnsPayment.m in Sources */ = {isa = PBXBuildFile; fileRef = 63FAA472233E052800BCCA88 /* RNSnsPayment.m */; };
-		63FAA479233E052800BCCA88 /* EVNPaymentManager.m in Sources */ = {isa = PBXBuildFile; fileRef = 63FAA476233E052800BCCA88 /* EVNPaymentManager.m */; };
-		63FAA47A233E052800BCCA88 /* EVNAliManager.m in Sources */ = {isa = PBXBuildFile; fileRef = 63FAA477233E052800BCCA88 /* EVNAliManager.m */; };
-		B3E7B58A1CC2AC0600A0062D /* RNSnsShare.m in Sources */ = {isa = PBXBuildFile; fileRef = B3E7B5891CC2AC0600A0062D /* RNSnsShare.m */; };
+		A20000000000000000000001 /* EVNAliManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000001 /* EVNAliManager.swift */; };
+		A20000000000000000000002 /* EVNPaymentManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000002 /* EVNPaymentManager.swift */; };
+		A20000000000000000000003 /* EVNQQManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000003 /* EVNQQManager.swift */; };
+		A20000000000000000000004 /* EVNShareManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000004 /* EVNShareManager.swift */; };
+		A20000000000000000000005 /* EVNShareModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000005 /* EVNShareModel.swift */; };
+		A20000000000000000000006 /* EVNSnsOAuthManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000006 /* EVNSnsOAuthManager.swift */; };
+		A20000000000000000000007 /* EVNWeiboManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000007 /* EVNWeiboManager.swift */; };
+		A20000000000000000000008 /* EVNWXManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000008 /* EVNWXManager.swift */; };
+		A20000000000000000000009 /* RNSnsOAuth.m in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000009 /* RNSnsOAuth.m */; };
+		A2000000000000000000000A /* RNSnsOAuth.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000000A /* RNSnsOAuth.swift */; };
+		A2000000000000000000000B /* RNSnsPayment.m in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000000B /* RNSnsPayment.m */; };
+		A2000000000000000000000C /* RNSnsPayment.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000000C /* RNSnsPayment.swift */; };
+		A2000000000000000000000D /* RNSnsShare.m in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000000D /* RNSnsShare.m */; };
+		A2000000000000000000000E /* RNSnsShare.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000000E /* RNSnsShare.swift */; };
+		A2000000000000000000000F /* RNSnsSocial.m in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000000F /* RNSnsSocial.m */; };
+		A20000000000000000000010 /* RNSnsSocial.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000010 /* RNSnsSocial.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXCopyFilesBuildPhase section */
@@ -31,22 +39,22 @@
 
 /* Begin PBXFileReference section */
 		134814201AA4EA6300B7C361 /* libRNSnsShare.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = libRNSnsShare.a; sourceTree = BUILT_PRODUCTS_DIR; };
-		6364AC4B232F9E6300990E0C /* EVNShareModel.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = EVNShareModel.h; sourceTree = "<group>"; };
-		6364AC4C232F9E6300990E0C /* EVNShareModel.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = EVNShareModel.m; sourceTree = "<group>"; };
-		6364AC4D232F9E6300990E0C /* EVNShareManager.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = EVNShareManager.m; sourceTree = "<group>"; };
-		6364AC4E232F9E6300990E0C /* EVNWXManager.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = EVNWXManager.m; sourceTree = "<group>"; };
-		6364AC4F232F9E6300990E0C /* RNSnsSocial.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = RNSnsSocial.m; sourceTree = "<group>"; };
-		6364AC50232F9E6400990E0C /* EVNWXManager.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = EVNWXManager.h; sourceTree = "<group>"; };
-		6364AC51232F9E6400990E0C /* EVNShareManager.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = EVNShareManager.h; sourceTree = "<group>"; };
-		6364AC52232F9E6400990E0C /* RNSnsSocial.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = RNSnsSocial.h; sourceTree = "<group>"; };
-		63FAA472233E052800BCCA88 /* RNSnsPayment.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = RNSnsPayment.m; sourceTree = "<group>"; };
-		63FAA473233E052800BCCA88 /* EVNAliManager.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = EVNAliManager.h; sourceTree = "<group>"; };
-		63FAA474233E052800BCCA88 /* RNSnsPayment.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = RNSnsPayment.h; sourceTree = "<group>"; };
-		63FAA475233E052800BCCA88 /* EVNPaymentManager.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = EVNPaymentManager.h; sourceTree = "<group>"; };
-		63FAA476233E052800BCCA88 /* EVNPaymentManager.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = EVNPaymentManager.m; sourceTree = "<group>"; };
-		63FAA477233E052800BCCA88 /* EVNAliManager.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = EVNAliManager.m; sourceTree = "<group>"; };
-		B3E7B5881CC2AC0600A0062D /* RNSnsShare.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = RNSnsShare.h; sourceTree = "<group>"; };
-		B3E7B5891CC2AC0600A0062D /* RNSnsShare.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = RNSnsShare.m; sourceTree = "<group>"; };
+		A10000000000000000000001 /* EVNAliManager.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = EVNAliManager.swift; sourceTree = "<group>"; };
+		A10000000000000000000002 /* EVNPaymentManager.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = EVNPaymentManager.swift; sourceTree = "<group>"; };
+		A10000000000000000000003 /* EVNQQManager.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = EVNQQManager.swift; sourceTree = "<group>"; };
+		A10000000000000000000004 /* EVNShareManager.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = EVNShareManager.swift; sourceTree = "<group>"; };
+		A10000000000000000000005 /* EVNShareModel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = EVNShareModel.swift; sourceTree = "<group>"; };
+		A10000000000000000000006 /* EVNSnsOAuthManager.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = EVNSnsOAuthManager.swift; sourceTree = "<group>"; };
+		A10000000000000000000007 /* EVNWeiboManager.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = EVNWeiboManager.swift; sourceTree = "<group>"; };
+		A10000000000000000000008 /* EVNWXManager.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = EVNWXManager.swift; sourceTree = "<group>"; };
+		A10000000000000000000009 /* RNSnsOAuth.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = RNSnsOAuth.m; sourceTree = "<group>"; };
+		A1000000000000000000000A /* RNSnsOAuth.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = RNSnsOAuth.swift; sourceTree = "<group>"; };
+		A1000000000000000000000B /* RNSnsPayment.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = RNSnsPayment.m; sourceTree = "<group>"; };
+		A1000000000000000000000C /* RNSnsPayment.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = RNSnsPayment.swift; sourceTree = "<group>"; };
+		A1000000000000000000000D /* RNSnsShare.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = RNSnsShare.m; sourceTree = "<group>"; };
+		A1000000000000000000000E /* RNSnsShare.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = RNSnsShare.swift; sourceTree = "<group>"; };
+		A1000000000000000000000F /* RNSnsSocial.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = RNSnsSocial.m; sourceTree = "<group>"; };
+		A10000000000000000000010 /* RNSnsSocial.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = RNSnsSocial.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -71,22 +79,22 @@
 		58B511D21A9E6C8500147676 = {
 			isa = PBXGroup;
 			children = (
-				63FAA473233E052800BCCA88 /* EVNAliManager.h */,
-				63FAA477233E052800BCCA88 /* EVNAliManager.m */,
-				63FAA475233E052800BCCA88 /* EVNPaymentManager.h */,
-				63FAA476233E052800BCCA88 /* EVNPaymentManager.m */,
-				63FAA474233E052800BCCA88 /* RNSnsPayment.h */,
-				63FAA472233E052800BCCA88 /* RNSnsPayment.m */,
-				6364AC51232F9E6400990E0C /* EVNShareManager.h */,
-				6364AC4D232F9E6300990E0C /* EVNShareManager.m */,
-				6364AC4B232F9E6300990E0C /* EVNShareModel.h */,
-				6364AC4C232F9E6300990E0C /* EVNShareModel.m */,
-				6364AC50232F9E6400990E0C /* EVNWXManager.h */,
-				6364AC4E232F9E6300990E0C /* EVNWXManager.m */,
-				6364AC52232F9E6400990E0C /* RNSnsSocial.h */,
-				6364AC4F232F9E6300990E0C /* RNSnsSocial.m */,
-				B3E7B5881CC2AC0600A0062D /* RNSnsShare.h */,
-				B3E7B5891CC2AC0600A0062D /* RNSnsShare.m */,
+				A10000000000000000000001 /* EVNAliManager.swift */,
+				A10000000000000000000002 /* EVNPaymentManager.swift */,
+				A10000000000000000000003 /* EVNQQManager.swift */,
+				A10000000000000000000004 /* EVNShareManager.swift */,
+				A10000000000000000000005 /* EVNShareModel.swift */,
+				A10000000000000000000006 /* EVNSnsOAuthManager.swift */,
+				A10000000000000000000007 /* EVNWeiboManager.swift */,
+				A10000000000000000000008 /* EVNWXManager.swift */,
+				A10000000000000000000009 /* RNSnsOAuth.m */,
+				A1000000000000000000000A /* RNSnsOAuth.swift */,
+				A1000000000000000000000B /* RNSnsPayment.m */,
+				A1000000000000000000000C /* RNSnsPayment.swift */,
+				A1000000000000000000000D /* RNSnsShare.m */,
+				A1000000000000000000000E /* RNSnsShare.swift */,
+				A1000000000000000000000F /* RNSnsSocial.m */,
+				A10000000000000000000010 /* RNSnsSocial.swift */,
 				134814211AA4EA7D00B7C361 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -148,14 +156,22 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				6364AC55232F9E6400990E0C /* EVNWXManager.m in Sources */,
-				63FAA478233E052800BCCA88 /* RNSnsPayment.m in Sources */,
-				6364AC56232F9E6400990E0C /* RNSnsSocial.m in Sources */,
-				6364AC54232F9E6400990E0C /* EVNShareManager.m in Sources */,
-				63FAA47A233E052800BCCA88 /* EVNAliManager.m in Sources */,
-				63FAA479233E052800BCCA88 /* EVNPaymentManager.m in Sources */,
-				B3E7B58A1CC2AC0600A0062D /* RNSnsShare.m in Sources */,
-				6364AC53232F9E6400990E0C /* EVNShareModel.m in Sources */,
+				A20000000000000000000001 /* EVNAliManager.swift in Sources */,
+				A20000000000000000000002 /* EVNPaymentManager.swift in Sources */,
+				A20000000000000000000003 /* EVNQQManager.swift in Sources */,
+				A20000000000000000000004 /* EVNShareManager.swift in Sources */,
+				A20000000000000000000005 /* EVNShareModel.swift in Sources */,
+				A20000000000000000000006 /* EVNSnsOAuthManager.swift in Sources */,
+				A20000000000000000000007 /* EVNWeiboManager.swift in Sources */,
+				A20000000000000000000008 /* EVNWXManager.swift in Sources */,
+				A20000000000000000000009 /* RNSnsOAuth.m in Sources */,
+				A2000000000000000000000A /* RNSnsOAuth.swift in Sources */,
+				A2000000000000000000000B /* RNSnsPayment.m in Sources */,
+				A2000000000000000000000C /* RNSnsPayment.swift in Sources */,
+				A2000000000000000000000D /* RNSnsShare.m in Sources */,
+				A2000000000000000000000E /* RNSnsShare.swift in Sources */,
+				A2000000000000000000000F /* RNSnsSocial.m in Sources */,
+				A20000000000000000000010 /* RNSnsSocial.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -199,7 +215,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 8.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.1;
 				MTL_ENABLE_DEBUG_INFO = YES;
 				ONLY_ACTIVE_ARCH = YES;
 				SDKROOT = iphoneos;
@@ -236,7 +252,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 8.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.1;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				SDKROOT = iphoneos;
 				VALIDATE_PRODUCT = YES;
@@ -256,6 +272,7 @@
 				OTHER_LDFLAGS = "-ObjC";
 				PRODUCT_NAME = RNSnsShare;
 				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
 			};
 			name = Debug;
 		};
@@ -272,6 +289,7 @@
 				OTHER_LDFLAGS = "-ObjC";
 				PRODUCT_NAME = RNSnsShare;
 				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
 			};
 			name = Release;
 		};

@@ -2,9 +2,11 @@
   "name": "react-native-sns-share",
   "version": "1.3.5",
   "description": "",
-  "main": "index.js",
+  "main": "index.ts",
+  "types": "index.ts",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "typecheck": "tsc --noEmit",
+    "test": "npm run typecheck"
   },
   "keywords": [
     "react-native",
@@ -19,6 +21,14 @@
   "homepage": "https://github.com/xiaoxinbo118/react-native-sns-share/",
   "license": "MIT",
   "peerDependencies": {
-    "react-native": "^0.41.2"
+    "react-native": ">=0.41.2"
+  },
+  "devDependencies": {
+    "@react-native/typescript-config": "0.88.1",
+    "@types/jest": "^29.5.14",
+    "@types/react": "19.3.0",
+    "react": "19.3.1",
+    "react-native": "0.88.1",
+    "typescript": "~5.9.3"
   }
 }

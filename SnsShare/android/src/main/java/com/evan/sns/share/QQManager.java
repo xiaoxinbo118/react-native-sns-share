@@ -75,7 +75,7 @@ public class QQManager {
                     result.append("accessToken=");
                     result.append(accessToken);
                     result.append("expiration_date=");
-                    result.append(accessToken);
+                    result.append(expiresIn);
 
                     mLoginHandler.onSuccess(result.toString());
                     mLoginHandler = null;
