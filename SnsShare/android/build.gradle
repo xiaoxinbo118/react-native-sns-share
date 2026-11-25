@@ -35,5 +35,5 @@ dependencies {
     implementation 'com.tencent.mm.opensdk:wechat-sdk-android-without-mta:6.7.9'
     implementation 'com.alipay.sdk:alipaysdk-android:15.8.35'
     implementation(name: 'core-13.10.8', ext: 'aar')
-    implementation(name: 'open_sdk_r6137_lite', ext: 'jar')
+    implementation(name: 'open_sdk_3.5.19_r9483ffc7_lite_androidx', ext: 'jar')
 }

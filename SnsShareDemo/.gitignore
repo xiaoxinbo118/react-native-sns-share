@@ -27,6 +27,7 @@ project.xcworkspace
 build/
 .idea
 .gradle
+.cxx/
 local.properties
 *.iml
 

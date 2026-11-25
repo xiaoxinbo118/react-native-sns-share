@@ -11,7 +11,7 @@ import com.facebook.react.defaults.DefaultReactActivityDelegate
 class MainActivity : ReactActivity() {
   override fun onActivityResult(requestCode: Int, resultCode: Int, data: Intent?) {
     super.onActivityResult(requestCode, resultCode, data)
-    WeiboManager.getInstance().doResultIntent(requestCode, resultCode, data)
+    WeiboManager.getInstance().doResultIntent(this, requestCode, resultCode, data)
     QQManager.getInstance().doResultIntent(requestCode, resultCode, data)
   }
 

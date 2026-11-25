@@ -102,6 +102,10 @@ public class QQManager {
         }
 
         @Override
+        public void onWarning(int warningCode) {
+        }
+
+        @Override
         public void onCancel() {
             if (mLoginHandler != null) {
                 mLoginHandler.onError(-1, "用户取消");

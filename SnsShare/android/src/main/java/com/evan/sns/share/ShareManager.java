@@ -64,7 +64,7 @@ public class ShareManager {
         ImageObject imageObject = new ImageObject();
         byte[] bytes = getThumb(shareEntity.getThumb());
         Bitmap bitmap = BitmapFactory.decodeByteArray(bytes, 0, bytes.length);
-        imageObject.setImageObject(bitmap);
+        imageObject.setImageData(bitmap);
 
         message.imageObject = imageObject;
 

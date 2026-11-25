@@ -4,20 +4,18 @@ import android.app.Activity;
 import android.content.Context;
 import android.content.Intent;
 
-import com.sina.weibo.sdk.WbSdk;
 import com.sina.weibo.sdk.api.WeiboMultiMessage;
 import com.sina.weibo.sdk.auth.AuthInfo;
 import com.sina.weibo.sdk.auth.Oauth2AccessToken;
 import com.sina.weibo.sdk.auth.WbAuthListener;
-import com.sina.weibo.sdk.auth.WbConnectErrorMessage;
-import com.sina.weibo.sdk.auth.sso.SsoHandler;
+import com.sina.weibo.sdk.common.UiError;
+import com.sina.weibo.sdk.openapi.IWBAPI;
+import com.sina.weibo.sdk.openapi.WBAPIFactory;
 import com.sina.weibo.sdk.share.WbShareCallback;
-import com.sina.weibo.sdk.share.WbShareHandler;
 
 public class WeiboManager {
-    private SsoHandler mSsoHandler;
+    private IWBAPI mWeiboAPI;
     private AsyncWorkHandler mSsoResultHandler;
-    private WbShareHandler mShareHandler;
     private AsyncWorkHandler mShareResultHandler;
 
     public static final String SCOPE =
@@ -37,88 +35,80 @@ public class WeiboManager {
 
 
     public void registerApp(Context context, String appId, String redirectUrl) {
-        WbSdk.install(context, new AuthInfo(context, appId, redirectUrl, WeiboManager.SCOPE));
+        mWeiboAPI = WBAPIFactory.createWBAPI(context);
+        mWeiboAPI.registerApp(context, new AuthInfo(context, appId, redirectUrl, WeiboManager.SCOPE));
     }
 
     public void shareMessage(Activity activity, WeiboMultiMessage message, AsyncWorkHandler handler) {
-
-        mShareHandler = new WbShareHandler(activity);
-        mShareHandler.registerApp();
-
-        mShareHandler.shareMessage(message, false);
-
         mShareResultHandler = handler;
+        mWeiboAPI.shareMessage(activity, message, false);
     }
 
     public void authorize(Activity activity, AsyncWorkHandler handler) {
-        mSsoHandler = new SsoHandler(activity);
         mSsoResultHandler = handler;
-
-        mSsoHandler.authorize(new WbSsoResult());
+        mWeiboAPI.authorize(activity, new WbSsoResult());
     }
 
-    public void doResultIntent(int requestCode, int resultCode, Intent data) {
-        if (mShareHandler != null) {
-            mShareHandler.doResultIntent(data, new WbShareResult());
+    public void doResultIntent(Activity activity, int requestCode, int resultCode, Intent data) {
+        if (mWeiboAPI == null) {
+            return;
         }
 
-        if (mSsoHandler != null) {
-            mSsoHandler.authorizeCallBack(requestCode, resultCode, data);
+        if (mShareResultHandler != null && mWeiboAPI.isShareResult(requestCode, resultCode, data)) {
+            mWeiboAPI.doResultIntent(data, new WbShareResult());
+        }
+
+        if (mSsoResultHandler != null && mWeiboAPI.isAuthorizeResult(requestCode, resultCode, data)) {
+            mWeiboAPI.authorizeCallback(activity, requestCode, resultCode, data);
         }
     }
 
     private class WbShareResult implements WbShareCallback {
         @Override
-        public void onWbShareSuccess() {
+        public void onComplete() {
             mShareResultHandler.onSuccess("");
             mShareResultHandler = null;
-            mShareHandler = null;
         }
 
         @Override
-        public void onWbShareCancel() {
+        public void onCancel() {
             mShareResultHandler.onError(-1, "has canceled");
             mShareResultHandler = null;
-            mShareHandler = null;
         }
 
         @Override
-        public void onWbShareFail() {
+        public void onError(UiError error) {
             mShareResultHandler.onError(-2, "has failed");
             mShareResultHandler = null;
-            mShareHandler = null;
         }
     }
 
     private class WbSsoResult implements WbAuthListener {
         @Override
-        public void onSuccess(Oauth2AccessToken token) {
+        public void onComplete(Oauth2AccessToken token) {
             StringBuilder result = new StringBuilder();
             result.append("user_id=");
             result.append(token.getUid());
             result.append("access_token=");
-            result.append(token.getToken());
+            result.append(token.getAccessToken());
             result.append("expiration_date=");
             result.append(token.getExpiresTime());
             result.append("refresh_token=");
             result.append(token.getRefreshToken());
             mSsoResultHandler.onSuccess(result.toString());
             mSsoResultHandler = null;
-            mSsoHandler = null;
         }
 
         @Override
-        public void cancel() {
+        public void onCancel() {
             mSsoResultHandler.onError(-1, "has canceled");
             mSsoResultHandler = null;
-            mSsoHandler = null;
         }
 
         @Override
-        public void onFailure(WbConnectErrorMessage errorMessage) {
-            mSsoResultHandler.onError(Integer.parseInt(errorMessage.getErrorCode()), "has failed");
+        public void onError(UiError error) {
+            mSsoResultHandler.onError(error.errorCode, "has failed");
             mSsoResultHandler = null;
-            mSsoHandler = null;
         }
     }
 }
